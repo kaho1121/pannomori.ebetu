@@ -1,0 +1,321 @@
+/* --- ベーススタイル --- */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: #693C3C;
+  background-color: #FFFFFF;
+}
+
+.hero {
+  width: 100%;
+  background-color: #B7EDCA; 
+  padding: 10px 10px;
+  box-sizing: border-box;
+}
+
+.main-header {
+  background-color: #B7EDCA;
+  text-align: left;
+  padding: 20px 0;
+}
+
+.main-header img {
+  width: 70%;
+  height: auto;
+  max-width: 100%; /* スマホでは縮小 */
+}
+
+/*診断ちゅ～*/
+.app-theme {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.app-theme img {
+  max-width: 100%;  /* 親要素からはみ出さない */
+  width: 600px;
+  height: auto;     /* 縦横比を維持 */
+  display: block;   /* 余計な隙間防止 */
+  margin: 0 auto;   /* 中央寄せ（不要なら消す） */
+}
+
+.bread-left {
+  position: absolute;
+  top: 300px;    /* 上からの距離（調整してOK） */
+  left: 70px;  /* 右からの距離（調整してOK） */
+  width: 250px; /* 画像の大きさ（調整してOK） */
+  z-index: 10;
+  }
+
+  
+.bread-right {
+position: absolute;
+top: 300px;    /* 上からの距離（調整してOK） */
+right: 70px;  /* 右からの距離（調整してOK） */
+width: 250px; /* 画像の大きさ（調整してOK） */
+z-index: 10;
+}
+
+  /* ハンバーガーメニュー ここから*/
+  /* メニュー本体（最初は画面外） */
+  
+.lead {
+  line-height: 2;
+  font-size: 20px;
+  font-weight: 600;  
+}
+
+.nav{
+  position: fixed;
+  top: 0;
+  left: 100%;
+  width: 100%;
+  height: 100vh;
+  background: rgba(255, 254, 254, 0.9);
+  color: #693C3C;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: left 0.5s;
+  z-index: 9999;
+}
+
+.nav ul{
+  list-style:none;
+}
+
+.nav li:not(:last-child){
+  margin-bottom: 30px;
+}
+
+.nav a{
+  color: #693C3C;
+}
+
+/* ナビゲーションボタン（開く） */
+#navbtn {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  background: none;
+  border: none;
+  width: auto;
+  height: auto;
+  cursor: pointer;
+  z-index: 10000;
+  padding: 0;
+  overflow: visible;
+}
+
+.humburger-img{
+  width: 80px;
+  height: auto;
+  max-width: 100%;
+
+  overflow: visible;
+}
+
+/* 最初は食べかけを隠す */
+.humburger-img.bite {
+  display: none;
+}
+
+/* open時に切り替え */
+html.open .humburger-img.normal {
+  display: none;
+}
+
+html.open .humburger-img.bite {
+  display: block;
+}
+
+/* ===== open時 ===== */
+html.open .nav {
+  left: 0;
+}
+  
+/* ハンバーガーメニュー ここまで*/
+
+
+  .chooose_box {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 15px;
+  }
+  
+  /* 質問ブロック */
+
+  .chooose_box > div {
+    margin-bottom: 30px;
+  }
+  
+  .chooose_box p {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #693C3C; /* 質問文の文字色も同じ色 */
+  }
+
+  
+  /* ボタン（選択肢） */
+  .btn {
+    display: block;
+    text-decoration: none;
+    background: #F6F0B4; /* ボタン背景色 */
+    color: #693C3C;      /* ボタン文字色 */
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: 2px solid #E6DFA4; /* ボタン周りのやさしいボーダー色 */
+    border-radius: 15px;       /* 丸角 15px */
+    text-align: center;
+    font-size: 1em;
+    transition: background-color 0.2s, transform 0.1s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .btn:hover {
+    background-color: #EBE5A7; /* ホバー時少し濃いめ */
+    transform: translateY(-2px);
+  }
+  
+  .btn:active {
+    background-color: #E6E0A0;
+    transform: translateY(0);
+  }
+  
+  /* 結果ブロック */
+  .result {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #FFFFFF; /* 背景白 */
+    border: 2px solid #F6F0B4;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    color: #693C3C;
+    text-align: center;
+  }
+  
+  .result h2 {
+    font-size: 1.4em;
+    margin-bottom: 12px;
+    color: #693C3C;
+  }
+  
+  .result p {
+    font-size: 1em;
+    color: #693C3C;
+    line-height: 1.5;
+  }
+  .shop-image {
+    width: 500px;       /* 横幅を固定 */
+    height: 300px;      /* 縦幅も固定で正方形 */
+    object-fit: cover;  /* 画像を切り抜いて正方形にフィット */
+    border-radius: 10px; /* optional: 角を丸くする */
+  }
+
+  /* 一覧へボタン */
+  .result-buttons {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 60px;
+  }
+  
+  .result-btn.list {
+    display: inline-block;
+    padding: 16px 50px;
+    background: #F5F2B5;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 550;  
+    color: #6B3E2E;
+    text-decoration: none;
+
+    transition: transform 0.2s;
+  }
+
+
+  /*トップへボタン*/
+  
+  .result-btn.top {
+    display: inline-block;
+    padding: 16px 50px;
+    background: none;
+    border-radius: 20px;
+    border: 4px solid #F5F2B5;
+    font-size: 15px;
+    font-weight: 550;  
+    color: #6B3E2E;
+    text-decoration: none;
+
+    transition: transform 0.2s;
+  }
+
+  .result-btn:hover {
+    animation: bounce 0.4s ease;
+  }
+
+  @keyframes bounce {
+    0% {
+      transform: scale(1);
+    }
+    40% {
+      transform: scale(1.1);
+    }
+    60% {
+      transform: scale(0.95);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  
+
+  /* レスポンシブ対応（スマホ表示） */
+  @media screen and (max-width: 480px) {
+    .bread-left,
+    .bread-right {
+      display: none;
+    }
+    .shop-image {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+    }
+    .btn {
+      padding: 12px 16px;
+      font-size: 0.95em;
+    }
+    .chooose_box p {
+      font-size: 1em;
+    }
+    .result {
+      padding: 16px;
+    }
+    .app-theme img {
+      width: 90%;
+      max-width: 300px;
+    }
+    .result-btn {
+      width: 30%;
+      text-align: center;
+    }
+    body {
+      font-size: 14px;
+    }
+    .lead {
+      font-size: 16px;
+    }
+    .result h2 {
+      font-size: 1.2em;
+    }
+    .humburger-img {
+      width: 50px;
+    }
+  }

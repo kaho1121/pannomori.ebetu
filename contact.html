@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <link rel="icon" href="images/sinboru.png">
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ぱんのもり江別</title>
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+  <!-- ヘッダー -->
+
+  <header class="hero">
+    <div class="main-header">
+      <img src="images/header.png" alt="ヘッダー画像">
+    </div>
+  </header>
+
+  <!-- メイン -->
+  <main>
+
+    <link href='https://fonts.googleapis.com/css?family=Open Sans' rel='stylesheet' type='text/css'>
+    <link href="connect.css" rel="stylesheet">
+    <div id="content">
+      <h1>お問い合わせ</h1>
+
+      <form action=" " method="post" autocomplete="on">
+        <p>
+          <label for="username" class="icon-user"> 名前
+            <span class="required">*</span>
+          </label>
+          <input type="text" name="username" id="username" required="required" placeholder="Your Name" />
+        </p>
+
+        <p>
+          <label for="usermail" class="icon-envelope"> E-mail アドレス
+            <span class="required">*</span>
+          </label>
+          <input type="email" name="usermail" id="usermail" placeholder="I promise I hate spam too!"
+            required="required" />
+        </p>
+
+        <p>
+          <label for="usersite" class="icon-link"> Webサイト</label>
+          <input type="url" name="usersite" id="usersite" placeholder="eg: http://www.example.com" />
+        </p>
+
+        <p>
+          <label for="subject" class="icon-bullhorn"> タイトル</label>
+          <input type="text" name="subject" id="subject" placeholder="What would you like to talk about?" />
+        </p>
+
+        <p>
+          <label for="message" class="icon-comment"> メッセージ
+            <span class="required">*</span>
+          </label>
+          <textarea placeholder="Your message here and I'll answer as soon as possible " required="required"></textarea>
+        </p>
+        <p class="indication">Fields with
+          <span class="required"> * </span>are required
+        </p>
+
+        <input type="submit" value=" これを送る！ " />
+
+      </form>
+    </div>
+
+
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- ハンバーガー -->
+  <button id="navbtn" aria-label="メニューを開く">
+    <img src="images/humburger.png" alt="menu" class="humburger-img normal">
+    <img src="images/humburger-bite.png" class="humburger-img bite" alt="">
+  </button>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="diagnosis.html">パン屋さん診断</a></li>
+      <li><a href="list.html">お店一覧を見る</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</body>
+
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <link rel="icon" href="images/sinboru.png">
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ぱんのもり江別</title>
+  <link rel="stylesheet" href="css/diagnosis.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="main-header">
+      <img src="images/header.png" alt="ヘッダー画像">
+    </div>
+  </header>
+
+  <div class="chooose_box">
+
+    <div class="app-theme">
+      <img src="images/kadomaru.png">
+    </div>
+    <!--左パン-->
+    <img src="images/leftbread.png" class="bread-left">
+
+    <!--左パン-->
+    <img src="images/rightbread.png" class="bread-right">
+
+    <!-- Q1〜Q12 の質問ブロック -->
+    <div id="q_01">
+      <p>Q1：今行くならどっち？</p>
+      <a class="btn" href="#q_02" data-value="a">のんびり図書館</a>
+      <a class="btn" href="#q_02" data-value="b">はしゃげるテーマパーク</a>
+    </div>
+
+    <div id="q_02" style="display:none;">
+      <p>Q2：お腹の空き具合は？</p>
+      <a class="btn" href="#q_03" data-value="a">ほどほど…</a>
+      <a class="btn" href="#q_03" data-value="b">ぺこぺこ！</a>
+    </div>
+
+    <div id="q_03" style="display:none;">
+      <p>Q3：食べるときの理想のシーンは？</p>
+      <a class="btn" href="#q_04" data-value="a">おうちで落ち着いて</a>
+      <a class="btn" href="#q_04" data-value="b">お外で楽しく！</a>
+    </div>
+
+    <div id="q_04" style="display:none;">
+      <p>Q4：パンを選ぶ時の基準は？</p>
+      <a class="btn" href="#q_05" data-value="a">安心感・定番の味</a>
+      <a class="btn" href="#q_05" data-value="b">新しさ・話題性</a>
+    </div>
+
+    <div id="q_05" style="display:none;">
+      <p>Q5：今の気分をパンで例えるなら？</p>
+      <a class="btn" href="#q_06" data-value="a">ふんわり焼き立ての香り</a>
+      <a class="btn" href="#q_06" data-value="b">香ばしいパリっとした焼き色</a>
+    </div>
+
+    <div id="q_06" style="display:none;">
+      <p>Q6：今日の服装は？</p>
+      <a class="btn" href="#q_07" data-value="a">ゆるっとラフに</a>
+      <a class="btn" href="#q_07" data-value="b">おしゃれして出かけたい</a>
+    </div>
+
+    <div id="q_07" style="display:none;">
+      <p>Q7：今日はどんな音が心地よい？</p>
+      <a class="btn" href="#q_08" data-value="a">ゆるい音楽や静かな空気</a>
+      <a class="btn" href="#q_08" data-value="b">カフェのざわめきや町の音</a>
+    </div>
+
+    <div id="q_08" style="display:none;">
+      <p>Q8：今のエネルギー残量は？</p>
+      <a class="btn" href="#q_09" data-value="a">40％</a>
+      <a class="btn" href="#q_09" data-value="b">120％</a>
+    </div>
+
+    <div id="q_09" style="display:none;">
+      <p>Q9：直感で選ぶと？</p>
+      <a class="btn" href="#q_10" data-value="a">緑</a>
+      <a class="btn" href="#q_10" data-value="b">赤</a>
+    </div>
+
+    <div id="q_10" style="display:none;">
+      <p>Q10：今の天気は？</p>
+      <a class="btn" href="#q_11" data-value="a">雨または曇り</a>
+      <a class="btn" href="#q_11" data-value="b">晴れ</a>
+    </div>
+
+    <div id="q_11" style="display:none;">
+      <p>Q11：江別の特産品何か知っている？</p>
+      <a class="btn" href="#q_12" data-value="a">意外と知らない..！</a>
+      <a class="btn" href="#q_12" data-value="b">たくさん知っている！</a>
+    </div>
+
+    <div id="q_12" style="display:none;">
+      <p>Q12：どちらかというと食べたいものは？</p>
+      <a class="btn end" href="#" data-value="a">懐かしいやさしい味！</a>
+      <a class="btn end" href="#" data-value="b">ガツンと濃い味！</a>
+    </div>
+  </div>
+
+    <!-- 結果 12 種類 — 初期ではすべて hidden -->
+    <div id="answer_01" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>カフェ＆ベーカリー　アマム</p>
+      <img src="images/amamu.jpeg" alt="パン屋さん1" class="shop-image"></img>
+      <p>道産小麦を使った無添加のパンや焼き菓子が並び、バンズ自体も美味しいハンバーガーが目玉のベーカリーカフェ。温かい雰囲気で、パンだけでなくイートインにもぴったりなお店です。</p>
+      <p>住所：北海道江別市上江別東町 44-8
+        電話番号：011-807-0300
+        アクセス：JR江別駅から車で約5分／バス「ゆめみ野」下車徒歩約5分。 食べログ+1
+        営業時間：10:00〜18:00（売り切れ次第終了）・定休日：水曜日。</p>
+    </div>
+
+    <div id="answer_02" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>パン工房　あさのわ</p>
+      <img src="images/asanowa.jpg" alt="パン屋さん２" class="shop-image"></img>
+      <p>「パン工房あさのわ」は、地元・江別産の小麦や食材を使った、やさしい味わいのパンが並ぶ小さなベーカリー。素材の良さを生かしたシンプルなパンが多く、日常に寄り添うほっとするお店です。</p>
+      <p>住所：北海道江別市朝日町14-5
+        電話番号：011-398-5884
+        アクセス：JR江別駅から徒歩約10分
+        営業時間：10:00〜17:00（売り切れ次第終了）
+        定休日：日曜・月曜</p>
+    </div>
+
+    <div id="answer_03" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>FATE BAKE</p>
+      <img src="images/fatebake.jpeg" alt="パン屋さん03" class="shop-image"></img>
+      <p>住宅街の中にある、小さなパン屋さん。道産小麦『はるゆたか』などを使い、サクサクのクロワッサンや香り高いクロックムッシュが人気です。スイーツ系やドリンクも揃っていて、気軽に立ち寄れる雰囲気です。</p>
+      <p>住所：北海道江別市見晴台 15-11
+        電話番号：011-398-7035
+        アクセス：バス停「見晴台緑地」すぐ／駐車場3台あり
+        営業時間：9:00〜17:00（売り切れ次第終了）
+        定休日：日曜日・月曜日</p>
+    </div>
+
+    <div id="answer_04" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>ブランジェール ラパン</p>
+      <img src="images/rapan.jpeg" alt="パン屋さん04" class="shop-image"></img>
+      <p>
+        地元・江別産や北海道産の小麦を使い、常時10種類以上の食パンが並ぶ「ラパン」。ウサギをシンボルに、菓子パンや動物キャラパンまで幅広く揃え、ふわふわ＆香り豊かなパン体験が楽しめるお店です。
+      </p>
+      <p>
+        住所：北海道江別市野幌町 76-1
+        電話番号：011-382-2138
+        アクセス：JR 野幌駅から徒歩約10分。バス「野幌公民館」等下車1分
+        営業時間：10:00〜18:00
+        定休日：日曜日・日曜と続く祝日
+      </p>
+    </div>
+
+    <div id="answer_05" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>ニレカゼ</p>
+      <img src="images/nirekaze1.jpeg" alt="パン屋さん04" class="shop-image"></img>
+      <p>
+        「ぱん屋 ニレカゼ」は、北海道産小麦を使用し、シンプルで飾らないパンが魅力のベーカリーです。クロワッサンやクリームパン、枝豆チーズパンなど、
+        毎日食べたくなるような優しい味わいのパンが並びます。住宅街の中にあり、静かな雰囲気の中でパンを楽しめるお店です。
+      </p>
+      <p>
+        住所：北海道江別市幸町14-6 OMレジデンス野幌 1F
+        電話番号：011-391-0878
+        営業時間：月・木・金・土・日 11:00〜18:00（売り切れ次第終了）
+        定休日：火曜日・水曜日
+      </p>
+    </div>
+
+    <div id="answer_06" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>niros bake</p>
+      <img src="images/niros.jpeg" alt="パン屋さん06" class="shop-image">
+      <p>小麦粉、砂糖不使用の味と素材にこだわった「低糖質専門店 niros bake（ニロズベイク）」。お弁当やマフィンなどもあり、ダイエットしている人でも気兼ねなく食べれるものが豊富です！</p>
+      <p>住所：北海道江別市見晴台15-11
+        電話番号：011-398-7035
+        営業時間：9:00〜17:00（売り切れ次第終了）
+        定休日：日曜日・月曜日
+        駐車場：店舗前に3台分あり</p>
+    </div>
+
+    <div id="answer_07" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>SUSIE SMITH BAKESHOP</p>
+      <img src="images/susiesmith.jpeg" alt="パン屋さん07" class="shop-image"></img>
+      <p>江別市緑ケ丘にある小さなベーカリーで、ベーグル・スコーン・マフィン・ブラウニーなど焼き菓子とパンが並びます。火曜と土曜だけの営業なので、
+        訪れるなら早めがおすすめです。自宅の一角という雰囲気で、温かみのあるお店です。</p>
+      <p>住所：北海道江別市緑ケ丘 34-15
+        電話番号：090-1529-4289
+        アクセス：野幌駅から徒歩約17〜22分（住宅街の中）
+        営業時間・定休日：火曜・土曜 10:00〜16:00／月・水・木・金・日 定休日（売り切れ次第終了）</p>
+    </div>
+
+    <div id="answer_08" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>picco bakery</p>
+      <img src="images/picco.jpeg" alt="パン屋さん08" class="shop-image"></img>
+      <p>Picco Bakeryは、定番のパンから餃子パンなど変わり種もそろえているお店です。そしてパンが少し小ぶりで作られている為、お子様でも食べきれたり、複数のパンを食べることもできるのがすごく魅力的なパン屋さんです。</p>
+      <P>住所：北海道江別市中央町42-29
+        電話番号：011-378-9420
+        営業時間：9:00〜17:00（売り切れ次第終了）
+        定休日：水曜日、第3火曜日
+        駐車場：店舗前に3台分あり</P>
+    </div>
+
+    <div id="answer_09" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>パン屋ねこのさんぽ</p>
+      <img src="images/nekonopann.jpg" alt="パン屋さん9" class="shop-image"></img>
+      <p>
+        道産小麦100％を使ったこだわりのパンを、ネコモチーフで可愛く仕上げた「ねこのさんぽ」。商店街に自動販売機も設置され、散歩ついでにふらっと立ち寄りたくなるベーカリーです。
+      </p>
+      <p>
+        住所：北海道江別市大麻東町 13-16
+        電話番号：011-376-0057
+        アクセス：大麻駅から徒歩約14分、商店街「大麻銀座商店街」内
+        営業時間：8:00〜15:00（売り切れ次第終了）　定休日：水曜・木曜
+      </p>
+    </div>
+
+    <div id="answer_10" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>クロワッサンファクトリーMIL</p>
+      <img src="images/mil.jpeg" alt="パン屋さん10" class="shop-image"></img>
+      <p>「MIL」は、牛乳100％の生地で作るクロワッサン専門店。ふわっと香るミルクリッチな生地と、スイーツ風クロワッサンまで楽しめるバリエーションが魅力です。選ぶワクワクが詰まった、江別の小さな名店です。</p>
+      <P>住所：北海道江別市東光町 35-10
+        アクセス：JR函館本線「江別駅」から徒歩約13〜15分
+        営業時間：10:00〜17:00（商品がなくなり次第終了）
+        定休日：不定休（月曜・金曜が多め</P>
+    </div>
+
+    <div id="answer_11" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>flam!</p>
+      <img src="images/flam.jpeg" alt="パン屋さん11" class="shop-image"></img>
+      <p>水色の可愛いコンテナ店舗で、オーガニック・減農薬の北海道産小麦を使ったハード系パンが自慢です。毎日食べたくなる優しい味わいを目指し、一つ一つ丁寧に焼き上げられています。</p>
+      <p>住所：北海道江別市ゆめみ野南町 2-20
+        電話番号：011-398-3002
+        アクセス：JRバス新25・循環江95「ゆめみ野中央」下車 徒歩1分
+        営業時間：金・土・日曜日 10:00〜15:00（売り切れ次第終了）</p>
+    </div>
+
+    <div id="answer_12" class="result" style="display:none;">
+      <h2>あなたにおすすめのパン屋さんは</h2>
+      <p>ほっぺぱん</p>
+      <img src="images/hoppepann.jpeg" alt="パン屋さん12" class="shop-image"></img>
+      <p>江別の「ほっぺぱん」は、ふわふわもちもちの北海道産小麦のコッペパンが自慢。おかず系からあまい系まで好きな具材を選んで、自分だけのパンを作れるのが楽しいお店です。
+        朝の小窓販売も人気で、まちに愛される優しい雰囲気が魅力です。</p>
+      <P>住所：北海道江別市野幌町 53-55
+        電話番号：011-389-8883
+        アクセス：野幌駅北口から徒歩約1〜2分
+        営業時間：
+        通常営業：9:30〜18:00（※コッペパンは7:30〜小窓販売開始）
+        定休日：日曜・月曜が多いですが、変更あるのでSNS等で確認を！</P>
+    </div>
+
+    <div class="result-buttons">
+      <a href="list.html" class="result-btn list">お店一覧を見る</a>
+      <a href="index.html" class="result-btn top">トップに戻る</a>
+    </div>
+
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- ハンバーガー -->
+  <button id="navbtn" aria-label="メニューを開く">
+    <img src="images/humburger.png" alt="menu" class="humburger-img normal">
+    <img src="images/humburger-bite.png" class="humburger-img bite" alt="">
+  </button>
+
+  <nav class="nav">
+    <ul>
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="diagnosis.html">パン屋さん診断</a></li>
+      <li><a href="list.html">お店一覧を見る</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </nav>
+</body>
+
+</html>
